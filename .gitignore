@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+release/
+build/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.exe
+*.msi
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
