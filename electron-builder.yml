@@ -1,0 +1,30 @@
+appId: com.physiloop.dynamics2026
+productName: PhysiLoop Dynamics 2026
+executableName: PhysiLoopDynamics2026
+directories:
+  output: Windows-Installer-2026
+  buildResources: public
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+extraMetadata:
+  name: physiloop-dynamics-2026
+  productName: PhysiLoop Dynamics 2026
+  main: electron/main.cjs
+win:
+  icon: public/icon.ico
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: PhysiLoop-Dynamics-2026-Setup.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: PhysiLoop Dynamics 2026
+  uninstallDisplayName: PhysiLoop Dynamics 2026
